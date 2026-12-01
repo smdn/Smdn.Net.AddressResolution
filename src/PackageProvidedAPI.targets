@@ -9,7 +9,7 @@ SPDX-License-Identifier: MIT
       ($(TargetFramework.StartsWith('net46')) and '$(TargetFramework)' != 'net46') or
       $(TargetFramework.StartsWith('netstandard2.0'))
     ">
-      <ItemGroup><PackageReference Update="Microsoft.Bcl.HashCode" Version="1.0.0" /></ItemGroup>
+      <ItemGroup><PackageReference Update="Microsoft.Bcl.HashCode" Version="6.0.0" /></ItemGroup>
     </When>
     <Otherwise>
       <ItemGroup><PackageReference Remove="Microsoft.Bcl.HashCode" /></ItemGroup>
